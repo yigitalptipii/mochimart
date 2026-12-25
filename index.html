@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="format-detection" content="telephone=no">
+<title>Mochi Mart: Support / Destek</title>
+<link rel="icon" href="icon.png">
+<style>
+:root { --paper: #FFFBF2; --card: #FFFFFF; --ink: #573527; --soft: #8A6A58; --line: #F0DFC8; --link: #A8324A; }
+@media (prefers-color-scheme: dark) {
+  :root { --paper: #2B1F1A; --card: #382A23; --ink: #FBEBDD; --soft: #CDB3A2; --line: #4D3A31; --link: #FFB3BF; }
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--paper); color: var(--ink);
+  font: 17px/1.6 ui-rounded, "SF Pro Rounded", system-ui, -apple-system, "Segoe UI", sans-serif; }
+header, main, footer { max-width: 720px; margin: 0 auto; padding: 0 16px; }
+header { display: flex; align-items: center; gap: 14px; padding-top: 28px; }
+header img { width: 60px; height: 60px; border-radius: 14px; }
+header strong { font-size: 20px; }
+nav { display: flex; flex-wrap: wrap; gap: 4px 18px; }
+nav a { display: inline-block; padding: 6px 0; }
+article { background: var(--card); border: 1px solid var(--line); border-radius: 20px; padding: 8px 22px 14px; margin: 22px 0;
+  scroll-margin-top: 120px; }
+main:has(article:target) article:not(:target) { display: none; }
+article nav { border-top: 1px solid var(--line); margin-top: 22px; padding-top: 8px; }
+h1 { font-size: 26px; line-height: 1.25; margin: 18px 0 10px; }
+h2 { font-size: 19px; line-height: 1.35; margin: 26px 0 6px; }
+p, ul { margin: 0 0 12px; }
+ul { padding-left: 22px; }
+a { color: var(--link); overflow-wrap: anywhere; }
+footer { color: var(--soft); font-size: 15px; padding-bottom: 36px; }
+</style>
+</head>
+<body>
+<header><img src="icon.png" alt=""><div><strong>Mochi Mart</strong><nav><a href="#en" lang="en">English</a><a href="#tr" lang="tr">Türkçe</a></nav></div></header>
+<main>
+<article id="en" lang="en">
+<h1>Mochi Mart support</h1>
+<p>Write to <a href="mailto:wisegamestudio@gmail.com">wisegamestudio@gmail.com</a> with anything that does not work, or that you would like to see in the game. We try to answer within a few days. It helps to name your iPhone and the version, which stands at the bottom of the settings.</p>
+<h2>I am stuck in a level</h2>
+<p>Every level can be solved, and you can try again as often as you like. Take products out in another order: look at what the customers at the counter want first, and keep a basket free for as long as you can.</p>
+<h2>My progress is gone, or I have a new iPhone</h2>
+<p>Your progress lives on your phone, not on a server. It moves to a new iPhone when you set that phone up from a backup or straight from the old one. If you delete the game, the progress is deleted with it, and we have no copy.</p>
+<h2>I hear nothing</h2>
+<p>Look at the music and sound switches in the settings of the game. The game stays quiet when your iPhone is in silent mode, and its music waits while another app is playing.</p>
+<h2>Too much is moving</h2>
+<p>Switch on "Reduce motion" in the settings of the game.</p>
+<h2>What do you know about me?</h2>
+<p>Nothing, as long as you do not write to us. The details are in the privacy policy.</p>
+<nav><a href="privacy.html#en">Privacy policy</a></nav>
+</article>
+<article id="tr" lang="tr">
+<h1>Mochi Mart destek</h1>
+<p>Çalışmayan bir şey olursa ya da oyunda görmek istediğin bir şey varsa <a href="mailto:wisegamestudio@gmail.com">wisegamestudio@gmail.com</a> adresine yaz. Birkaç gün içinde yanıtlamaya çalışırız. iPhone modelini ve ayarların en altında duran sürüm numarasını eklersen daha çabuk yardım edebiliriz.</p>
+<h2>Bir seviyede takıldım</h2>
+<p>Bütün seviyelerin çözümü var ve istediğin kadar tekrar deneyebilirsin. Ürünleri başka bir sırayla al: Önce tezgâhtaki müşterilerin ne istediğine bak ve bir sepeti olabildiğince uzun süre boş tut.</p>
+<h2>İlerlemem kayboldu ya da yeni bir iPhone aldım</h2>
+<p>İlerlemen bir sunucuda değil, telefonunda durur. Yeni iPhone'unu bir yedekten ya da doğrudan eskisinden kurarsan ilerlemen de taşınır. Oyunu silersen ilerlemen de silinir, bizde bir kopyası yoktur.</p>
+<h2>Ses gelmiyor</h2>
+<p>Oyunun ayarlarındaki müzik ve ses düğmelerine bak. iPhone'un sessizdeyken oyun da susar, başka bir uygulama çalarken oyunun müziği bekler.</p>
+<h2>Çok fazla hareket var</h2>
+<p>Oyunun ayarlarından "Hareketi azalt" seçeneğini aç.</p>
+<h2>Hakkımda ne biliyorsunuz?</h2>
+<p>Bize yazmadığın sürece hiçbir şey. Ayrıntılar gizlilik politikasında.</p>
+<nav><a href="privacy.html#tr">Gizlilik politikası</a></nav>
+</article>
+</main>
+<footer>Mochi Mart, WiseRock</footer>
+</body>
+</html>
